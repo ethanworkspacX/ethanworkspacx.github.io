@@ -1,11 +1,111 @@
+
 <!DOCTYPE html>
-<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ball Rush</title></head>
-<body style="background:#111;color:#fff;text-align:center;font-family:sans-serif;padding:40px">
-<h1>Ball Rush</h1>
-<p>Free maze game by Neon Orbit Studios. Reach the goal!</p>
-<a href="https://play.google.com/store/apps/details?id=com.ethan.ballrush"
- style="background:#01875f;color:#fff;padding:16px 28px;border-radius:8px;text-decoration:none;font-size:20px">
- Get it on Google Play</a>
-<p style="color:#aaa;font-size:14px;margin-top:30px">If the button doesn't open, tap the ⋮ menu and choose "Open in Chrome".<br>Or search "Ball Rush" by Neon Orbit Studios on Google Play.</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ball Rush | Play Now</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101018;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+}
+
+.container {
+    max-width: 420px;
+    width: 100%;
+}
+
+.logo {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.tagline {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.description {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.play-button {
+    display: block;
+    background: #087f5b;
+    color: white;
+    text-decoration: none;
+    padding: 17px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.play-button:hover {
+    background: #099268;
+}
+
+.footer {
+    margin-top: 45px;
+    color: #777;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">🟠</div>
+
+    <h1>BALL RUSH</h1>
+
+    <p class="tagline">
+        A MAZE PUZZLE GAME BY NEON ORBIT STUDIOS
+    </p>
+
+    <p class="description">
+        Think smart. Find your path. Beat the maze.
+        <br><br>
+        Challenge your brain with Ball Rush!
+    </p>
+
+    <a class="play-button"
+       href="https://play.google.com/store/apps/details?id=com.ethan.ballrush&hl=en_IN">
+       GET IT ON GOOGLE PLAY
+    </a>
+
+    <div class="footer">
+        © 2026 Neon Orbit Studios. All rights reserved.
+    </div>
+
+</div>
+
+</body>
+</html>
