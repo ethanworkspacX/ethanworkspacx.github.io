@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ball Rush</title></head>
+<body style="background:#111;color:#fff;text-align:center;font-family:sans-serif;padding:40px">
+<h1>Ball Rush</h1>
+<p>Free maze game by Neon Orbit Studios. Reach the goal!</p>
+<a href="https://play.google.com/store/apps/details?id=com.ethan.ballrush"
+ style="background:#01875f;color:#fff;padding:16px 28px;border-radius:8px;text-decoration:none;font-size:20px">
+ Get it on Google Play</a>
+<p style="color:#aaa;font-size:14px;margin-top:30px">If the button doesn't open, tap the ⋮ menu and choose "Open in Chrome".<br>Or search "Ball Rush" by Neon Orbit Studios on Google Play.</p>
+</body></html>
